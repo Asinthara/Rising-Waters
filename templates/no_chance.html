@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>Flood Prediction Result</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='result.css') }}">
+
+</head>
+
+<body>
+
+<div class="result-container safe">
+
+    <div class="icon">✅</div>
+
+    <h1>Low Flood Risk</h1>
+
+    <p>
+
+        According to the trained XGBoost model,
+        the possibility of flooding is currently
+        <b>LOW</b>.
+
+    </p>
+
+    <div class="tips">
+
+        <h3>Recommendations</h3>
+
+        <ul>
+
+            <li>Continue monitoring weather.</li>
+
+            <li>Maintain drainage systems.</li>
+
+            <li>Stay updated with forecasts.</li>
+
+            <li>Follow local authority updates.</li>
+
+        </ul>
+
+    </div>
+
+    <div class="buttons">
+
+        <a href="/predict">
+
+            <button>
+
+                Predict Again
+
+            </button>
+
+        </a>
+
+        <a href="/">
+
+            <button class="home">
+
+                Home
+
+            </button>
+
+        </a>
+
+    </div>
+
+</div>
+
+</body>
+
+</html>

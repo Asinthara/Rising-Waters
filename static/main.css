@@ -1,0 +1,210 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+body{
+    background:linear-gradient(rgba(240,247,255,.85),rgba(240,247,255,.85)),
+    url("https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=1600&q=80");
+    background-size:cover;
+    background-position:center;
+    background-attachment:fixed;
+}
+
+/* ---------- NAVBAR ---------- */
+
+.navbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:#0b2d5c;
+    padding:18px 60px;
+    box-shadow:0 4px 15px rgba(0,0,0,.2);
+}
+
+.logo{
+    color:white;
+    font-size:30px;
+    font-weight:bold;
+}
+
+.navbar ul{
+    display:flex;
+    list-style:none;
+}
+
+.navbar li{
+    margin-left:30px;
+}
+
+.navbar a{
+    color:white;
+    text-decoration:none;
+    font-size:18px;
+    font-weight:600;
+}
+
+.navbar a:hover{
+    color:#4fc3f7;
+}
+
+/* ---------- PREDICTION PAGE ---------- */
+
+.prediction-section{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:70px 20px;
+}
+
+.prediction-card{
+
+    width:700px;
+
+    background:white;
+
+    border-radius:20px;
+
+    padding:40px;
+
+    box-shadow:0 15px 35px rgba(0,0,0,.18);
+
+}
+
+.prediction-card h1{
+
+    text-align:center;
+
+    color:#0b2d5c;
+
+    font-size:46px;
+
+    margin-bottom:10px;
+
+}
+
+.prediction-card p{
+
+    text-align:center;
+
+    color:#666;
+
+    margin-bottom:35px;
+
+    font-size:18px;
+
+}
+
+.form-group{
+
+    margin-bottom:25px;
+
+}
+
+.form-group label{
+
+    display:block;
+
+    margin-bottom:10px;
+
+    color:#0b2d5c;
+
+    font-size:18px;
+
+    font-weight:bold;
+
+}
+
+.form-group input{
+
+    width:100%;
+
+    padding:15px;
+
+    border-radius:10px;
+
+    border:1px solid #d9d9d9;
+
+    font-size:17px;
+
+    transition:.3s;
+
+}
+
+.form-group input:focus{
+
+    border:2px solid #1976d2;
+
+    outline:none;
+
+    box-shadow:0 0 10px rgba(25,118,210,.2);
+
+}
+
+button{
+
+    width:100%;
+
+    padding:18px;
+
+    border:none;
+
+    border-radius:12px;
+
+    background:#1565c0;
+
+    color:white;
+
+    font-size:20px;
+
+    font-weight:bold;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+    margin-top:10px;
+
+}
+
+button:hover{
+
+    background:#0d47a1;
+
+    transform:translateY(-2px);
+
+}
+
+/* ---------- MOBILE ---------- */
+
+@media(max-width:768px){
+
+.navbar{
+
+    flex-direction:column;
+
+}
+
+.navbar ul{
+
+    margin-top:15px;
+
+}
+
+.prediction-card{
+
+    width:95%;
+
+    padding:25px;
+
+}
+
+.prediction-card h1{
+
+    font-size:34px;
+
+}
+
+}
